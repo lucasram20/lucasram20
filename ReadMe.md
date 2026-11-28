@@ -1,29 +1,6 @@
-```text
-[ lucas@github ] ─────────────────────────────────────────────────────
-
-  ██╗      ██╗   ██╗  ██████╗   █████╗  ███████╗
-  ██║      ██║   ██║ ██╔════╝  ██╔══██╗ ██╔════╝
-  ██║      ██║   ██║ ██║       ███████║ ███████╗
-  ██║      ██║   ██║ ██║       ██╔══██║ ╚════██║
-  ███████╗ ╚██████╔╝ ╚██████╗  ██║  ██║ ███████║
-  ╚══════╝  ╚═════╝   ╚═════╝  ╚═╝  ╚═╝ ╚══════╝
-
-$ whoami
-  lucasram20 — developer, builder, perpetual learner
-
-$ cat about.txt
-  Passionate developer who likes learning new stuff and
-  trying out whatever piques my interest.
-
-$ tree ~/stack
-  ~/stack
-  ├── languages    js · ts · python · c++ · rust
-  ├── frontend     react · react-native · expo · next.js · vite
-  ├── tooling      bun · npm · pnpm · docker · github-actions
-  └── backend      cloudflare · firebase · appwrite · postgresql
-
-$ _
-```
+<p align="center">
+  <img src="./terminal.svg" alt="Lucas Terminal" width="100%" />
+</p>
 
 <p align="center">
   <code><a href="https://github.com/lucasram20">[ github ]</a></code>
