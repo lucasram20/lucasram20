@@ -1,44 +1,43 @@
-<h1 align="center">Hi, I'm Lucas</h1>
+```text
+[ lucas@github ] ─────────────────────────────────────────────────────
 
-<br/>
+  ██╗      ██╗   ██╗  ██████╗   █████╗  ███████╗
+  ██║      ██║   ██║ ██╔════╝  ██╔══██╗ ██╔════╝
+  ██║      ██║   ██║ ██║       ███████║ ███████╗
+  ██║      ██║   ██║ ██║       ██╔══██║ ╚════██║
+  ███████╗ ╚██████╔╝ ╚██████╗  ██║  ██║ ███████║
+  ╚══════╝  ╚═════╝   ╚═════╝  ╚═╝  ╚═╝ ╚══════╝
 
-<h2 align="center">
-  <img src="https://api.iconify.design/lucide/user.svg?color=%23c9d1d9" width="18" />&nbsp; About Me
-</h2>
+$ whoami
+  lucasram20 — developer, builder, perpetual learner
+
+$ cat about.txt
+  Passionate developer who likes learning new stuff and
+  trying out whatever piques my interest.
+
+$ tree ~/stack
+  ~/stack
+  ├── languages    js · ts · python · c++ · rust
+  ├── frontend     react · react-native · expo · next.js · vite
+  ├── tooling      bun · npm · pnpm · docker · github-actions
+  └── backend      cloudflare · firebase · appwrite · postgresql
+
+$ _
+```
 
 <p align="center">
-  I'm a developer who enjoys learning new technologies and building whatever piques my interest — from web and mobile apps with <strong>TypeScript &amp; React</strong> to systems work in <strong>Rust &amp; C++</strong>.
+  <code><a href="https://github.com/lucasram20">[ github ]</a></code>
+  &nbsp;·&nbsp;
+  <code><a href="https://linkedin.com/in/your-handle">[ linkedin ]</a></code>
+  &nbsp;·&nbsp;
+  <code><a href="mailto:your.email@example.com">[ email ]</a></code>
 </p>
 
 <br/>
 
-<h2 align="center">
-  <img src="https://api.iconify.design/lucide/link.svg?color=%23c9d1d9" width="18" />&nbsp; Connect
-</h2>
-
 <p align="center">
-  <a href="https://github.com/lucasram20"><img src="https://api.iconify.design/simple-icons/github.svg?color=%23c9d1d9" width="26" alt="GitHub" /></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/your-handle"><img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%23c9d1d9" width="26" alt="LinkedIn" /></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:your.email@example.com"><img src="https://api.iconify.design/lucide/mail.svg?color=%23c9d1d9" width="26" alt="Email" /></a>
+  <code>$ fetch --stats</code>
 </p>
-
-<br/>
-
-<h2 align="center">
-  <img src="https://api.iconify.design/lucide/layers.svg?color=%23c9d1d9" width="18" />&nbsp; Tech Stack
-</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,py,cpp,rust,react,nextjs,vite,bun,npm,pnpm,docker,githubactions,cloudflare,firebase,postgres&theme=dark&perline=8" alt="Tech Stack" />
-</p>
-
-<br/>
-
-<h2 align="center">
-  <img src="https://api.iconify.design/lucide/bar-chart-2.svg?color=%23c9d1d9" width="18" />&nbsp; GitHub Stats
-</h2>
 
 <p align="center">
   <img height="155" src="https://github-readme-streak-stats.herokuapp.com/?user=lucasram20&hide_border=true&background=0D1117&ring=C9D1D9&fire=E6EDF3&currStreakNum=E6EDF3&sideNums=C9D1D9&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681&stroke=21262D" alt="GitHub Streak" />
@@ -48,9 +47,9 @@
 
 <br/>
 
-<h2 align="center">
-  <img src="https://api.iconify.design/lucide/activity.svg?color=%23c9d1d9" width="18" />&nbsp; Activity
-</h2>
+<p align="center">
+  <code>$ ./snake.sh</code>
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/lucasram20/lucasram20/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
@@ -59,5 +58,9 @@
 <br/>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" width="480" alt="Random Dev Quote" />
+  <code>$ fortune</code>
+</p>
+
+<p align="center">
+  <img width="500" src="https://quotes-github-readme.vercel.app/api?type=horizontal&backgroundColor=0d1117&quoteColor=c9d1d9&authorColor=8b949e&symbolColor=6e7681" alt="Random Dev Quote" />
 </p>
